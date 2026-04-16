@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuclear Energy & SDG 7 | USF Engineering</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --accent: #00ffb3; --bg: #0f172a; --card: #1e293b; --text-muted: #94a3b8; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { scroll-behavior: smooth; background: var(--bg); color: white; line-height: 1.6; }
+
+        nav {
+            position: fixed; width: 100%; background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px); padding: 15px; text-align: center;
+            z-index: 1000; border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: 500; transition: 0.3s; font-size: 0.9rem; }
+        nav a:hover { color: var(--accent); }
+
+        .hero {
+            height: 60vh; display: flex; align-items: center; justify-content: center;
+            text-align: center; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+            url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1400&q=80');
+            background-size: cover; background-position: center; padding: 20px;
+        }
+        .hero h1 { font-size: clamp(2rem, 5vw, 3.5rem); color: var(--accent); margin-bottom: 10px; }
+        .hero p { font-size: 1.1rem; max-width: 800px; margin: auto; opacity: 0.9; }
+
+        section { padding: 80px 20px; max-width: 1100px; margin: auto; }
+        .section-title { font-size: 2.2rem; margin-bottom: 30px; color: var(--accent); border-left: 5px solid var(--accent); padding-left: 20px; }
+
+        .intro-box { background: var(--card); border-radius: 20px; padding: 40px; margin-top: -60px; position: relative; border: 1px solid rgba(0, 255, 179, 0.2); box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+        .qr-wrapper { text-align: center; margin: 30px 0; }
+        .qr-code { background: white; padding: 15px; border-radius: 12px; display: inline-block; }
+        .qr-code img { width: 160px; height: 160px; display: block; }
+        .qr-caption { margin-top: 10px; font-size: 0.85rem; color: var(--accent); font-weight: 600; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin: 40px 0; }
+        .card { background: #1e293b; padding: 30px; border-radius: 15px; border: 1px solid rgba(255,255,255,0.05); transition: 0.3s; }
+        .card:hover { border-color: var(--accent); transform: translateY(-5px); }
+        .card h3 { color: var(--accent); margin-bottom: 12px; font-size: 1.2rem; }
+        .card p { font-size: 0.9rem; color: #cbd5e1; }
+
+        .infographic { background: white; padding: 20px; border-radius: 15px; margin: 40px 0; text-align: center; }
+        .infographic img { max-width: 100%; height: auto; border-radius: 8px; }
+
+        footer { background: #020617; padding: 60px 20px; border-top: 1px solid #1e293b; font-size: 0.85rem; color: var(--text-muted); }
+        .ref-item { margin-bottom: 10px; padding-left: 20px; text-indent: -20px; }
+
+        .fade { opacity: 0; transform: translateY(20px); transition: 0.8s ease-out; }
+        .fade.show { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#about">About Our Team</a>
+    <a href="#sdg">SDG 7 Strategy</a>
+    <a href="#nuclear">Advanced Tech</a>
+    <a href="#engineering">Engineering Roles</a>
+</nav>
+
+<div class="hero">
+    <div>
+        <h1>Clean Energy for a New Generation</h1>
+        <p>A technical guide to Nuclear Energy and Sustainable Development Goal 7.</p>
+    </div>
+</div>
+
+<section id="about" class="fade">
+    <div class="intro-box">
+        <h2 style="color:var(--accent); margin-bottom:15px;">Meet the USF Team</h2>
+        <p>We are four engineering students from the University of South Florida creating this resource on <b>UN Goal 7: Affordable and Clean Energy</b>. We focus on nuclear power as a reliable, carbon-free source. Our mission is to make complex energy infrastructure simple and relevant for high school juniors and seniors, highlighting the environmental and economic impacts of the energy transition.</p>
+        
+        <div class="qr-wrapper">
+            <div class="qr-code">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=https://github.com/kikbuts/GEA-v2/blob/main/About%20Our%20Team-1%20(1).pdf" alt="Scan for Team PDF">
+            </div>
+            <p class="qr-caption">SCAN TO VIEW FULL TEAM PROFILES & PDF</p>
+        </div>
+    </div>
+
+    <div class="grid">
+        <div class="card"><h3>Lucy Nguyen</h3><p>Industrial Engineering student specializing in analytical systems and cross-cultural communication.</p></div>
+        <div class="card"><h3>Philip McDonald</h3><p>Computer Engineering student focused on structural clarity and technical project leadership.</p></div>
+        <div class="card"><h3>Nikoli Malykhin</h3><p>Engineering Design specialist with expertise in visual communication and interactive graphics.</p></div>
+        <div class="card"><h3>Hemal Patel</h3><p>Civil Engineering student with practical experience in infrastructure safety and construction standards.</p></div>
+    </div>
+</section>
+
+<section id="sdg" class="fade">
+    <h2 class="section-title">UN Sustainable Development Goal 7</h2>
+    <p>SDG 7 aims to ensure access to affordable, reliable, sustainable, and modern energy for all. For students, this means understanding how <b>Target 7.a</b> (clean energy research) and <b>Target 7.b</b> (infrastructure upgrades) build a stable future economy.</p>
+    <div class="grid">
+        <div class="card">
+            <h3>7.a: Research & Investment</h3>
+            <p>Promoting international cooperation to access clean energy research and technology, including advanced nuclear designs.</p>
+        </div>
+        <div class="card">
+            <h3>7.b: Modern Infrastructure</h3>
+            <p>Expanding and upgrading technology to supply sustainable energy services to all communities.</p>
+        </div>
+    </div>
+</section>
+
+<section id="nuclear" class="fade">
+    <h2 class="section-title">Nuclear: The Reliable Baseload</h2>
+    <p>Nuclear energy provides a 24/7 "baseload" power supply, which is critical for supporting the Florida grid when intermittent sources like solar are unavailable. Modern <b>Small Modular Reactors (SMRs)</b> are factory-built and feature passive safety systems that require no human intervention to operate safely.</p>
+    <div class="infographic">
+        <img src="https://www.energy.gov/sites/default/files/2021-12/Holiday-Lights-Nuclear-Infographic-v2.png" alt="Nuclear Energy Infographic">
+        <p style="color:#334155; font-size:0.8rem; margin-top:10px;">Source: U.S. Department of Energy</p>
+    </div>
+</section>
+
+<section id="engineering" class="fade">
+    <h2 class="section-title">Engineering Your Future</h2>
+    <p>As future engineers, our role is to navigate the "Tradeoffs" of energy—balancing safety, cost, and environmental impact. We invite high school students to explore careers in materials science, AI, and civil engineering that will drive this transition.</p>
+    <div class="grid">
+        <div class="card"><h3>Safety Engineering</h3><p>Designing multi-layer containment and automated protocols to protect the public.</p></div>
+        <div class="card"><h3>Waste Stewardship</h3><p>Developing shielding and recycling methods for used fuel to ensure long-term sustainability.</p></div>
+    </div>
+</section>
+
+<footer>
+    <div style="max-width:1100px; margin:auto;">
+        <h3>References (IEEE Style)</h3>
+        <div class="ref-item">[1] USF Team, "About Our Team: Professional Profiles," 2026.</div>
+        <div class="ref-item">[2] United Nations, "Goal 7: Affordable and Clean Energy," 2024.</div>
+        <div class="ref-item">[3] U.S. Dept of Energy, "Advanced Small Modular Reactors," 2023.</div>
+        <div class="ref-item">[4] World Nuclear Association, "Advanced Nuclear Power Reactors," 2023.</div>
+        <p style="margin-top:20px; opacity:0.5;">&copy; 2026 USF Engineering Outreach Project.</p>
+    </div>
+</footer>
+
+<script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) entry.target.classList.add('show');
+        });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
